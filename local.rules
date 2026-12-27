@@ -1,0 +1,23 @@
+# Snort 3 Custom Intrusion Detection Rules
+# Author: Thomas R. Taylor Jr.
+# University of Maryland Global Campus
+# CYOP 605 - Introduction to Cyber Operations
+# Completed: September 2026
+# Environment: Authorized Academic Laboratory
+
+# Rule 1: TCP SYN Reconnaissance-Related Traffic
+# Detects matching SYN packets from the laboratory source.
+# SID: 3000001
+
+alert tcp 192.168.1.100 any -> 192.168.1.0/24 any (msg:"Custom Port Scan Detected"; flags:S; sid:3000001; rev:2;)
+
+# Rule 2: ICMP Traffic Detection
+# Detects ICMP traffic from the Windows VM to the Kali VM.
+# SID: 3000002
+
+alert icmp 10.11.27.102 any -> 10.11.27.100 any (msg:"Custom ICMP Ping Detected"; sid:3000002; rev:1;)
+
+# Notes:
+# Both rules generated alerts during authorized lab testing.
+# Matching traffic is not necessarily malicious.
+# Additional tuning is recommended for production environments.
