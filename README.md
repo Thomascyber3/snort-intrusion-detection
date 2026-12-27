@@ -225,3 +225,94 @@ All activities were performed within an authorized
 academic laboratory. The network addresses shown
 are private laboratory addresses. Original packet
 capture files are not distributed in this repository.
+
+
+---
+
+## Supporting Laboratory Evidence
+
+The following original screenshots document
+successful Snort 3 rule validation and network
+traffic investigation within an authorized
+academic cybersecurity laboratory.
+
+### 1. TCP Reconnaissance Detection Alerts
+
+Successfully triggered custom Snort rule
+SID 3000001 against the supplied reconnaissance
+packet capture.
+
+![Snort Reconnaissance Alerts](snort-reconnaissance-alerts.png)
+
+### 2. Reconnaissance Detection Statistics
+
+Snort reported 66 analyzed packets and 66
+generated alerts during the reconnaissance
+capture investigation.
+
+![Snort Reconnaissance Statistics](snort-reconnaissance-statistics.png)
+
+### 3. Wireshark ICMP Packet Capture
+
+Captured controlled ICMP traffic in Wireshark
+and saved the network capture in PCAPNG format
+for subsequent intrusion detection testing.
+
+![Wireshark ICMP Capture](wireshark-icmp-capture.png)
+
+### 4. Windows ICMP Traffic Generation
+
+Generated controlled ICMP traffic from the
+Windows virtual machine to the Kali Linux
+virtual machine.
+
+The ping test recorded 1,416 packets sent,
+1,416 responses received, and zero packet loss.
+
+![Windows Ping Results](windows-icmp-ping-results.png)
+
+### 5. Custom ICMP Detection Alerts
+
+Successfully triggered custom Snort rule
+SID 3000002 against the recorded laboratory
+ICMP traffic.
+
+![Snort ICMP Alerts](snort-icmp-alerts.png)
+
+### 6. Snort Packet Processing Statistics
+
+Snort reported 20,952 total analyzed packets
+while processing the recorded capture.
+
+This number represents analyzed packets,
+not the total number of ICMP alerts.
+
+![Snort Packet Statistics](snort-icmp-packet-statistics.png)
+
+## Custom Detection Rule Source File
+
+[View my custom Snort 3 detection rules](local.rules)
+
+## Verified Laboratory Results
+
+| Measurement | Result |
+|---|---:|
+| Custom detection rules validated | 2 |
+| Reconnaissance packets analyzed | 66 |
+| Reconnaissance alerts generated | 66 |
+| Successful ping responses | 1,416 |
+| Ping packet loss | 0% |
+| Total packets analyzed in ICMP capture | 20,952 |
+
+---
+
+These original laboratory screenshots and
+custom detection rules demonstrate practical
+experience with intrusion detection, detection
+engineering, network traffic analysis, and
+security alert validation.
+
+All activities were performed in an authorized
+academic laboratory. Generated alerts represent
+matching traffic and do not independently
+establish malicious activity.
